@@ -1,0 +1,507 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="La Terraza Latina, gastronomía, cultura y tradición latinoamericana en Raleigh.">
+    <meta name="robots" content="noindex, follow">
+    <meta name="theme-color" content="#85682E">
+    <title>La Terraza Latina | Gastronomía y Cultura</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header class="header">
+    <a href="#inicio" class="logo">LA TERRAZA LATINA</a>
+
+    <nav id="navigation" class="navigation" aria-label="Navegación">
+        <a href="#inicio" data-es="Inicio" data-en="Home">Inicio</a>
+        <a href="#nosotros" data-es="Nosotros" data-en="About">Nosotros</a>
+        <a href="#menu" data-es="Menú" data-en="Menu">Menú</a>
+        <a href="#contacto" data-es="Contacto" data-en="Contact">Contacto</a>
+        <a href="#reservas" class="nav-reserve" data-es="Reservas" data-en="Reservations">Reservas</a>
+    </nav>
+
+    <div class="header-actions">
+        <div class="languages">
+            <button id="lang-es" type="button" class="active" aria-pressed="true">ESP</button>
+            <span>|</span>
+            <button id="lang-en" type="button" aria-pressed="false">ENG</button>
+        </div>
+
+        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-controls="navigation" aria-expanded="false">☰</button>
+    </div>
+</header>
+
+<main>
+
+<!-- PORTADA -->
+
+<section class="hero" id="inicio">
+
+    <div class="hero-content">
+
+        <span class="eyebrow" data-es="GASTRONOMÍA & CULTURA" data-en="GASTRONOMY & CULTURE">GASTRONOMÍA & CULTURA</span>
+
+        <h1 data-es="Sabores que cuentan historias" data-en="Flavors that tell stories">Sabores que cuentan historias</h1>
+
+        <div class="line"></div>
+
+        <p data-es="Descubre la esencia de Latinoamérica en cada plato." data-en="Discover the essence of Latin America in every dish.">Descubre la esencia de Latinoamérica en cada plato.</p>
+
+        <a href="#reservas" class="button" data-es="Reserva tu mesa" data-en="Reserve your table">Reserva tu mesa</a>
+
+        <a href="#nosotros" class="discover">
+            <span data-es="DESCUBRE NUESTRA ESENCIA" data-en="DISCOVER OUR ESSENCE">DESCUBRE NUESTRA ESENCIA</span>
+            <span class="arrow">↓</span>
+        </a>
+
+    </div>
+
+</section>
+
+<!-- NUESTRA HISTORIA -->
+
+<section class="about section" id="nosotros">
+
+    <div class="about-grid container">
+
+        <div class="about-image reveal">
+            <img src="images/chef.jpeg" alt="Chef preparando un plato" data-alt-es="Chef preparando un plato" data-alt-en="Chef preparing a dish" loading="lazy">
+        </div>
+
+        <div class="about-text reveal">
+
+            <span class="eyebrow" data-es="NUESTRAS RAÍCES" data-en="OUR ROOTS">NUESTRAS RAÍCES</span>
+
+            <h2 data-es="Más que un restaurante" data-en="More than a restaurant">Más que un restaurante</h2>
+
+            <div class="line"></div>
+
+            <p data-es="La Terraza Latina nace con el propósito de reunir la riqueza gastronómica de Latinoamérica en un espacio donde la tradición, la cultura y la hospitalidad se encuentran. Nuestro concepto busca acercar los sabores de nuestra tierra a Raleigh, Carolina del Norte." data-en="La Terraza Latina was created to bring together the culinary richness of Latin America in a space where tradition, culture and hospitality meet. Our concept brings the flavors of our homeland to Raleigh, North Carolina.">
+                La Terraza Latina nace con el propósito de reunir la riqueza gastronómica de Latinoamérica en un espacio donde la tradición, la cultura y la hospitalidad se encuentran. Nuestro concepto busca acercar los sabores de nuestra tierra a Raleigh, Carolina del Norte.
+            </p>
+
+            <p data-es="Nuestra propuesta culinaria está inspirada en las recetas que han acompañado a generaciones de familias latinoamericanas, reinterpretadas con creatividad y un toque contemporáneo. Cada plato representa una oportunidad para descubrir nuestra cultura a través de sus sabores." data-en="Our culinary approach is inspired by recipes passed down through generations of Latin American families, reimagined with creativity and a contemporary touch. Every dish offers an opportunity to discover our culture through its flavors.">
+                Nuestra propuesta culinaria está inspirada en las recetas que han acompañado a generaciones de familias latinoamericanas, reinterpretadas con creatividad y un toque contemporáneo. Cada plato representa una oportunidad para descubrir nuestra cultura a través de sus sabores.
+            </p>
+
+            <p data-es="Creemos que la comida tiene el poder de unir personas, despertar recuerdos y crear nuevas historias. Por eso queremos ofrecer un ambiente acogedor donde cada visitante pueda sentirse como en casa." data-en="We believe food has the power to bring people together, awaken memories and create new stories. That is why we aim to offer a welcoming atmosphere where every guest can feel at home.">
+                Creemos que la comida tiene el poder de unir personas, despertar recuerdos y crear nuevas historias. Por eso queremos ofrecer un ambiente acogedor donde cada visitante pueda sentirse como en casa.
+            </p>
+
+            <a href="#menu" class="outline-button" data-es="Descubre nuestro menú" data-en="Discover our menu">Descubre nuestro menú</a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- NUESTRA FILOSOFÍA -->
+
+<section class="philosophy section" id="filosofia">
+
+    <div class="container">
+
+        <div class="section-heading reveal">
+
+            <span class="eyebrow" data-es="LO QUE NOS DEFINE" data-en="WHAT DEFINES US">LO QUE NOS DEFINE</span>
+
+            <h2 data-es="Nuestra filosofía" data-en="Our philosophy">Nuestra filosofía</h2>
+
+            <div class="line"></div>
+
+            <p data-es="Nuestra identidad se construye alrededor de tres valores que inspiran nuestra propuesta gastronómica." data-en="Our identity is built around three values that inspire our culinary approach.">
+                Nuestra identidad se construye alrededor de tres valores que inspiran nuestra propuesta gastronómica.
+            </p>
+
+        </div>
+
+        <div class="philosophy-grid">
+
+            <article class="philosophy-item reveal">
+
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M20 4C8 3 3 10 6 16c3 6 15 2 14-12Z"/>
+                    <path d="M3 21c4-7 8-10 13-13"/>
+                </svg>
+
+                <h3 data-es="Calidad y frescura" data-en="Quality and freshness">Calidad y frescura</h3>
+
+                <p data-es="Valoramos los ingredientes frescos, los sabores naturales y el cuidado de cada detalle, desde la preparación hasta la presentación de nuestros platos." data-en="We value fresh ingredients, natural flavors and attention to every detail, from preparation to the presentation of our dishes.">
+                    Valoramos los ingredientes frescos, los sabores naturales y el cuidado de cada detalle, desde la preparación hasta la presentación de nuestros platos.
+                </p>
+
+            </article>
+
+            <article class="philosophy-item reveal">
+
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M6 14a5 5 0 1 1 2-9 5 5 0 0 1 8 0 5 5 0 1 1 2 9v7H6Z"/>
+                    <path d="M6 17h12"/>
+                </svg>
+
+                <h3 data-es="Tradición y creatividad" data-en="Tradition and creativity">Tradición y creatividad</h3>
+
+                <p data-es="Nos inspiramos en las tradiciones culinarias de Latinoamérica para crear una propuesta que combina la autenticidad de nuestras raíces con una visión contemporánea." data-en="We draw inspiration from Latin American culinary traditions to combine the authenticity of our roots with a contemporary vision.">
+                    Nos inspiramos en las tradiciones culinarias de Latinoamérica para crear una propuesta que combina la autenticidad de nuestras raíces con una visión contemporánea.
+                </p>
+
+            </article>
+
+            <article class="philosophy-item reveal">
+
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M20 5c-3-3-7-1-8 2-1-3-5-5-8-2-5 5 2 11 8 16 6-5 13-11 8-16Z"/>
+                </svg>
+
+                <h3 data-es="Hospitalidad" data-en="Hospitality">Hospitalidad</h3>
+
+                <p data-es="Queremos que cada visita sea especial, ofreciendo un espacio donde las personas puedan compartir, celebrar y disfrutar de momentos inolvidables." data-en="We want every visit to be special, offering a space where people can share, celebrate and enjoy unforgettable moments.">
+                    Queremos que cada visita sea especial, ofreciendo un espacio donde las personas puedan compartir, celebrar y disfrutar de momentos inolvidables.
+                </p>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- GASTRONOMÍA -->
+
+<section class="gastronomy section" id="menu">
+
+    <div class="container">
+
+        <div class="section-heading reveal">
+
+            <span class="eyebrow" data-es="SABORES DE NUESTRA TIERRA" data-en="FLAVORS OF OUR LAND">SABORES DE NUESTRA TIERRA</span>
+
+            <h2 data-es="Nuestra gastronomía" data-en="Our cuisine">Nuestra gastronomía</h2>
+
+            <div class="line"></div>
+
+            <p data-es="Un recorrido por los sabores, aromas y tradiciones de Latinoamérica. Nuestra selección reúne preparaciones frescas, carnes a la parrilla, especialidades artesanales y bebidas tropicales que celebran la diversidad de nuestra cultura." data-en="A journey through the flavors, aromas and traditions of Latin America. Our selection brings together fresh dishes, grilled meats, handcrafted specialties and tropical drinks that celebrate our cultural diversity.">
+                Un recorrido por los sabores, aromas y tradiciones de Latinoamérica. Nuestra selección reúne preparaciones frescas, carnes a la parrilla, especialidades artesanales y bebidas tropicales que celebran la diversidad de nuestra cultura.
+            </p>
+
+        </div>
+
+        <div class="menu-grid">
+
+            <article class="food-card reveal">
+
+                <div class="food-image">
+                    <img src="images/ceviche.jpeg" alt="Ceviche tradicional" data-alt-es="Ceviche tradicional" data-alt-en="Traditional ceviche" loading="lazy">
+                </div>
+
+                <div class="food-content">
+
+                    <span class="eyebrow" data-es="ENTRADA" data-en="STARTER">ENTRADA</span>
+
+                    <h3 data-es="Ceviche tradicional" data-en="Traditional ceviche">Ceviche tradicional</h3>
+
+                    <p data-es="Una preparación inspirada en las costas latinoamericanas, con pescado marinado en cítricos, cebolla morada y hierbas frescas. Una combinación ligera y refrescante para comenzar." data-en="Inspired by the Latin American coastline, featuring citrus-marinated fish, red onion and fresh herbs. A light and refreshing way to begin your meal.">
+                        Una preparación inspirada en las costas latinoamericanas, con pescado marinado en cítricos, cebolla morada y hierbas frescas. Una combinación ligera y refrescante para comenzar.
+                    </p>
+
+                    <span class="price">$18</span>
+
+                </div>
+
+            </article>
+
+            <article class="food-card reveal">
+
+                <div class="food-image">
+                    <img src="images/churrasco.jpeg" alt="Churrasco latino" data-alt-es="Churrasco latino" data-alt-en="Latin grilled steak" loading="lazy">
+                </div>
+
+                <div class="food-content">
+
+                    <span class="eyebrow" data-es="PLATO PRINCIPAL" data-en="MAIN COURSE">PLATO PRINCIPAL</span>
+
+                    <h3 data-es="Churrasco latino" data-en="Latin grilled steak">Churrasco latino</h3>
+
+                    <p data-es="Un corte de carne preparado a la parrilla, acompañado de vegetales y una salsa de hierbas que realza su sabor. Inspirado en la tradición de las parrillas latinoamericanas." data-en="A grilled cut of steak served with vegetables and an herb sauce that enhances its flavor. Inspired by traditional Latin American grilling.">
+                        Un corte de carne preparado a la parrilla, acompañado de vegetales y una salsa de hierbas que realza su sabor. Inspirado en la tradición de las parrillas latinoamericanas.
+                    </p>
+
+                    <span class="price">$32</span>
+
+                </div>
+
+            </article>
+
+            <article class="food-card reveal">
+
+                <div class="food-image">
+                    <img src="images/empanadas.jpeg" alt="Empanadas artesanales" data-alt-es="Empanadas artesanales" data-alt-en="Handcrafted empanadas" loading="lazy">
+                </div>
+
+                <div class="food-content">
+
+                    <span class="eyebrow" data-es="ESPECIALIDAD" data-en="SPECIALTY">ESPECIALIDAD</span>
+
+                    <h3 data-es="Empanadas artesanales" data-en="Handcrafted empanadas">Empanadas artesanales</h3>
+
+                    <p data-es="Masa dorada y crujiente con un relleno lleno de sabor, inspirada en las recetas que se comparten en los hogares latinoamericanos. Una especialidad perfecta para disfrutar en compañía." data-en="Golden, crispy pastry with a flavorful filling, inspired by recipes shared in Latin American homes. A specialty perfect for enjoying together.">
+                        Masa dorada y crujiente con un relleno lleno de sabor, inspirada en las recetas que se comparten en los hogares latinoamericanos. Una especialidad perfecta para disfrutar en compañía.
+                    </p>
+
+                    <span class="price">$12</span>
+
+                </div>
+
+            </article>
+
+            <article class="food-card reveal">
+
+                <div class="food-image">
+                    <img src="images/bebida.jpeg" alt="Bebida tropical" data-alt-es="Bebida tropical" data-alt-en="Tropical drink" loading="lazy">
+                </div>
+
+                <div class="food-content">
+
+                    <span class="eyebrow" data-es="BEBIDA" data-en="BEVERAGE">BEBIDA</span>
+
+                    <h3 data-es="Maracuyá tropical" data-en="Tropical passion fruit">Maracuyá tropical</h3>
+
+                    <p data-es="Una bebida refrescante inspirada en los frutos tropicales de nuestra tierra. El equilibrio entre la dulzura y la acidez del maracuyá la convierte en el acompañamiento ideal." data-en="A refreshing drink inspired by the tropical fruits of our homeland. The balance between sweetness and the tanginess of passion fruit makes it an ideal accompaniment.">
+                        Una bebida refrescante inspirada en los frutos tropicales de nuestra tierra. El equilibrio entre la dulzura y la acidez del maracuyá la convierte en el acompañamiento ideal.
+                    </p>
+
+                    <span class="price">$9</span>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- NUESTRA EXPERIENCIA -->
+
+<section class="experience">
+
+    <div class="experience-content reveal">
+
+        <span class="eyebrow" data-es="MOMENTOS INOLVIDABLES" data-en="UNFORGETTABLE MOMENTS">MOMENTOS INOLVIDABLES</span>
+
+        <h2 data-es="Cada mesa, una nueva historia" data-en="Every table, a new story">Cada mesa, una nueva historia</h2>
+
+        <div class="line"></div>
+
+        <p data-es="La Terraza Latina es un espacio pensado para disfrutar de los pequeños y grandes momentos de la vida. Nuestra atmósfera combina elementos naturales, iluminación cálida y una estética inspirada en la belleza de Latinoamérica." data-en="La Terraza Latina is a space designed to enjoy life's little and big moments. Our atmosphere combines natural elements, warm lighting and an aesthetic inspired by the beauty of Latin America.">
+            La Terraza Latina es un espacio pensado para disfrutar de los pequeños y grandes momentos de la vida. Nuestra atmósfera combina elementos naturales, iluminación cálida y una estética inspirada en la belleza de Latinoamérica.
+        </p>
+
+        <p data-es="Desde una cena romántica hasta una reunión familiar o una celebración entre amigos, queremos que cada ocasión se convierta en un recuerdo especial." data-en="From a romantic dinner to a family gathering or a celebration with friends, we want every occasion to become a special memory.">
+            Desde una cena romántica hasta una reunión familiar o una celebración entre amigos, queremos que cada ocasión se convierta en un recuerdo especial.
+        </p>
+
+        <a href="#reservas" class="button" data-es="Vive la experiencia" data-en="Experience it yourself">Vive la experiencia</a>
+
+    </div>
+
+</section>
+
+<!-- RESERVAS -->
+
+<section class="reservations section" id="reservas">
+
+    <div class="section-heading reveal">
+
+        <span class="eyebrow" data-es="UN MOMENTO ESPECIAL" data-en="A SPECIAL MOMENT">UN MOMENTO ESPECIAL</span>
+
+        <h2 data-es="Reserva tu experiencia" data-en="Reserve your experience">Reserva tu experiencia</h2>
+
+        <div class="line"></div>
+
+        <p data-es="Elige la fecha, la hora y el número de invitados. Si estás celebrando una ocasión especial, puedes indicarlo en tu solicitud. Te invitamos a descubrir una experiencia llena de sabores, cultura y buenos momentos." data-en="Choose your date, time and number of guests. If you are celebrating a special occasion, you can mention it in your request. Discover an experience filled with flavors, culture and memorable moments.">
+            Elige la fecha, la hora y el número de invitados. Si estás celebrando una ocasión especial, puedes indicarlo en tu solicitud. Te invitamos a descubrir una experiencia llena de sabores, cultura y buenos momentos.
+        </p>
+
+    </div>
+
+    <form id="reservation-form" class="reservation-form">
+
+        <div class="field">
+
+            <label for="name" data-es="Nombre completo" data-en="Full name">Nombre completo</label>
+
+            <input type="text" id="name" required minlength="2" maxlength="80" placeholder="Nombre de prueba" data-placeholder-es="Nombre de prueba" data-placeholder-en="Test name">
+
+        </div>
+
+        <div class="field">
+
+            <label for="email" data-es="Correo electrónico" data-en="Email address">Correo electrónico</label>
+
+            <input type="email" id="email" required maxlength="120" placeholder="cliente@example.com">
+
+        </div>
+
+        <div class="form-row">
+
+            <div class="field">
+
+                <label for="date" data-es="Fecha" data-en="Date">Fecha</label>
+
+                <input type="date" id="date" required>
+
+            </div>
+
+            <div class="field">
+
+                <label for="time" data-es="Hora" data-en="Time">Hora</label>
+
+                <select id="time" required>
+                    <option value="" data-es="Seleccionar" data-en="Select">Seleccionar</option>
+                </select>
+
+            </div>
+
+        </div>
+
+        <div class="field">
+
+            <label for="guests" data-es="Número de personas" data-en="Number of guests">Número de personas</label>
+
+            <select id="guests" required>
+                <option value="1" data-es="1 persona" data-en="1 guest">1 persona</option>
+                <option value="2" selected data-es="2 personas" data-en="2 guests">2 personas</option>
+                <option value="3" data-es="3 personas" data-en="3 guests">3 personas</option>
+                <option value="4" data-es="4 personas" data-en="4 guests">4 personas</option>
+                <option value="5" data-es="5 personas" data-en="5 guests">5 personas</option>
+                <option value="6" data-es="6 personas" data-en="6 guests">6 personas</option>
+                <option value="7" data-es="7 personas" data-en="7 guests">7 personas</option>
+                <option value="8" data-es="8 personas" data-en="8 guests">8 personas</option>
+            </select>
+
+        </div>
+
+        <div class="field">
+
+            <label for="notes" data-es="Peticiones especiales" data-en="Special requests">Peticiones especiales</label>
+
+            <textarea id="notes" rows="4" maxlength="500" placeholder="¿Alguna ocasión especial?" data-placeholder-es="¿Alguna ocasión especial?" data-placeholder-en="Any special occasion?"></textarea>
+
+        </div>
+
+        <button type="submit" class="button submit-button" data-es="Solicitar reserva" data-en="Request reservation">Solicitar reserva</button>
+
+        <small class="demo-note" data-es="Formulario de demostración. No realiza reservas reales. Utiliza datos ficticios." data-en="Demo form. No real reservations are made. Use fictional information.">
+            Formulario de demostración. No realiza reservas reales. Utiliza datos ficticios.
+        </small>
+
+        <div id="form-message" role="status" aria-live="polite" hidden></div>
+
+    </form>
+
+</section>
+
+<!-- CONTACTO -->
+
+<section class="contact section" id="contacto">
+
+    <div class="container">
+
+        <div class="section-heading reveal">
+
+            <span class="eyebrow" data-es="TE ESPERAMOS" data-en="WE WELCOME YOU">TE ESPERAMOS</span>
+
+            <h2 data-es="Visítanos" data-en="Visit us">Visítanos</h2>
+
+            <div class="line"></div>
+
+            <p data-es="Descubre un rincón de Latinoamérica en Raleigh, donde la gastronomía y la cultura se encuentran." data-en="Discover a corner of Latin America in Raleigh, where gastronomy and culture come together.">
+                Descubre un rincón de Latinoamérica en Raleigh, donde la gastronomía y la cultura se encuentran.
+            </p>
+
+        </div>
+
+        <div class="contact-grid">
+
+            <div class="contact-item reveal">
+
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/>
+                    <circle cx="12" cy="10" r="2.5"/>
+                </svg>
+
+                <h3 data-es="Ubicación" data-en="Location">Ubicación</h3>
+
+                <p>Raleigh, North Carolina</p>
+
+            </div>
+
+            <div class="contact-item reveal">
+
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="12" cy="12" r="9"/>
+                    <path d="M12 7v5l3 2"/>
+                </svg>
+
+                <h3 data-es="Horario" data-en="Opening hours">Horario</h3>
+
+                <p data-es="Martes a domingo" data-en="Tuesday to Sunday">Martes a domingo</p>
+
+                <p>12:00 PM - 10:00 PM</p>
+
+            </div>
+
+            <div class="contact-item reveal">
+
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="3" y="5" width="18" height="16" rx="2"/>
+                    <path d="M7 3v4M17 3v4M3 10h18M9 14l6 4M15 14l-6 4"/>
+                </svg>
+
+                <h3 data-es="Descanso" data-en="Closed">Descanso</h3>
+
+                <p data-es="Lunes cerrado" data-en="Closed on Mondays">Lunes cerrado</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+<!-- PIE DE PÁGINA -->
+
+<footer>
+
+    <a href="#inicio" class="footer-logo">LA TERRAZA LATINA</a>
+
+    <p data-es="Gastronomía, cultura y tradición." data-en="Gastronomy, culture and tradition.">
+        Gastronomía, cultura y tradición.
+    </p>
+
+    <div class="line"></div>
+
+    <p>© 2026 La Terraza Latina</p>
+
+    <small data-es="Proyecto de demostración — Restaurante ficticio. Fotografías ilustrativas generadas con IA." data-en="Demo project — Fictional restaurant. Illustrative AI-generated photographs.">
+        Proyecto de demostración — Restaurante ficticio. Fotografías ilustrativas generadas con IA.
+    </small>
+
+</footer>
+
+<button id="back-top" aria-label="Volver arriba" hidden>↑</button>
+
+</body>
+</html>
